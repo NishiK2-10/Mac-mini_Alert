@@ -4695,5 +4695,26 @@
     "name": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
     "price": "",
     "detected_at": "2026-12-06T20:19:31+00:00"
+  },
+  {
+    "url": "https://www.apple.com/jp/shop/product/fu9e3j/a/Mac-mini-%E6%95%B4%E5%82%99%E6%B8%88%E8%A3%BD%E5%93%81-10%E3%82%B3%E3%82%A2CPU%E3%81%A810%E3%82%B3%E3%82%A2GPU%E3%82%92%E6%90%AD%E8%BC%89%E3%81%97%E3%81%9FApple-M4%E3%83%81%E3%83%83%E3%83%97%E3%82%AE%E3%82%AC%E3%83%93%E3%83%83%E3%83%88Ethernet?fnode=3a871332ef8232c03ef65aaeb571a2c3623c385b7dc502d482fb04bca74b49d5f9c00a554b0c7570199cc59b21746f5bc59089eff346eda781dcd73a6727e1ffd3901dc02f1535576abfe2af534aa287",
+    "product_id": "fu9e3j",
+    "name": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+    "price": "",
+    "detected_at": "2026-12-08T11:18:48+00:00"
+  },
+  {
+    "url": "https://www.apple.com/jp/shop/product/fcyt4j/a/Mac-mini-%E6%95%B4%E5%82%99%E6%B8%88%E8%A3%BD%E5%93%81-10%E3%82%B3%E3%82%A2CPU%E3%81%A810%E3%82%B3%E3%82%A2GPU%E3%82%92%E6%90%AD%E8%BC%89%E3%81%97%E3%81%9FApple-M4%E3%83%81%E3%83%83%E3%83%97%E3%82%AE%E3%82%AC%E3%83%93%E3%83%83%E3%83%88Ethernet?fnode=3a871332ef8232c03ef65aaeb571a2c3623c385b7dc502d482fb04bca74b49d5f9c00a554b0c7570199cc59b21746f5bc59089eff346eda781dcd73a6727e1ffd3901dc02f1535576abfe2af534aa287",
+    "product_id": "fcyt4j",
+    "name": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+    "price": "",
+    "detected_at": "2026-12-08T11:18:48+00:00"
+  },
+  {
+    "url": "https://www.apple.com/jp/shop/product/g1cf1j/a/Mac-mini-%E6%95%B4%E5%82%99%E6%B8%88%E8%A3%BD%E5%93%81-10%E3%82%B3%E3%82%A2CPU%E3%81%A810%E3%82%B3%E3%82%A2GPU%E3%82%92%E6%90%AD%E8%BC%89%E3%81%97%E3%81%9FApple-M4%E3%83%81%E3%83%83%E3%83%9710Gb-Ethernet?fnode=3a871332ef8232c03ef65aaeb571a2c3623c385b7dc502d482fb04bca74b49d5f9c00a554b0c7570199cc59b21746f5bc59089eff346eda781dcd73a6727e1ffd3901dc02f1535576abfe2af534aa287",
+    "product_id": "g1cf1j",
+    "name": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、10Gb Ethernet",
+    "price": "",
+    "detected_at": "2026-12-08T11:18:48+00:00"
   }
 ]
