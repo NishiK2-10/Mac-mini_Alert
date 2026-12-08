@@ -4716,5 +4716,12 @@
     "name": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、10Gb Ethernet",
     "price": "",
     "detected_at": "2026-12-08T11:18:48+00:00"
+  },
+  {
+    "url": "https://www.apple.com/jp/shop/product/fcyt4j/a/Mac-mini-%E6%95%B4%E5%82%99%E6%B8%88%E8%A3%BD%E5%93%81-10%E3%82%B3%E3%82%A2CPU%E3%81%A810%E3%82%B3%E3%82%A2GPU%E3%82%92%E6%90%AD%E8%BC%89%E3%81%97%E3%81%9FApple-M4%E3%83%81%E3%83%83%E3%83%97%E3%82%AE%E3%82%AC%E3%83%93%E3%83%83%E3%83%88Ethernet?fnode=ff70397f56316bab48c9a9b478c6d3a45846e3768b26f6568449a230bb436b46e3f3f24fca9ac6af384cd02ecf13b1c81caf06d23ad40b53dd09dd231b4f48bc1316fb15cee8305cb6c58cf5d45f6b0b",
+    "product_id": "fcyt4j",
+    "name": "Mac mini [整備済製品] 10コアCPUと10コアGPUを搭載したApple M4チップ、ギガビットEthernet",
+    "price": "",
+    "detected_at": "2026-12-08T22:34:18+00:00"
   }
 ]
